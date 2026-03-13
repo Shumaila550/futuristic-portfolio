@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+background:#050505;
+color:white;
+font-family:sans-serif;
+}
+
+.glow{
+background: radial-gradient(circle at top, #7c3aed, #050505);
+}
